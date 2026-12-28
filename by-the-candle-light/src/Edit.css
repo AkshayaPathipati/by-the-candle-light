@@ -1,0 +1,15 @@
+textarea {
+    resize: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    padding: 10px
+}
+
+.titleDiv {
+    align-items: center;
+}
+
+#ChapterTitle {
+    width: 50%;
+    font-size: 30px;
+}
